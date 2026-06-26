@@ -1,0 +1,7 @@
+interface:
+  display_name: "选课排课助手"
+  short_description: "根据原始课表与偏好枚举无冲突排课方案。"
+  default_prompt: "Use $course-scheduler to arrange courses from raw schedule text and my preferences."
+
+policy:
+  allow_implicit_invocation: true
